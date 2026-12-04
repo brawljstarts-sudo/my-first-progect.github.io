@@ -1,0 +1,129 @@
+body {
+    background-color: gainsboro; 
+    font-family: Arial, sans-serif;
+    font-size: 1em;
+    margin: 0;
+    padding: 0;
+    color: #2d3748;
+}
+
+header {
+    background-color: slategray;
+    color: white;
+    text-align: center;
+    padding: 1.5em;
+}
+
+nav a {
+    color: thistle;
+    margin: 0 1em;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 60em;
+    margin: 2em auto;
+    padding: 1em;
+    background-color: whitesmoke;
+    border-radius: 0.5em;
+}
+
+.slider-banner {
+    position: relative;
+    width: 100%;
+    height: 15em;
+    background-color: darkgray;
+    border-radius: 0.5em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1em;
+    box-sizing: border-box;
+    color: white;
+}
+
+.slider-arrow {
+    font-size: 2em;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Три картки контенту[cite: 155] */
+.cards-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5em;
+    margin-top: 2em;
+}
+
+.card {
+    background-color: white;
+    border: 0.05em solid lightgray;
+    border-radius: 0.5em;
+    padding: 1em;
+    width: 32%;
+    box-shadow: 0 0.2em 0.4em rgba(0,0,0,0.05);
+}
+
+.card-img-placeholder {
+    width: 100%;
+    height: 6em;
+    background-color: darkgray;
+    border-radius: 0.3em;
+    margin-bottom: 0.8em;
+}
+
+.banner-wrapper {
+    position: relative;
+    width: 18em;
+    height: 18em;
+    background-color: mistyrose;
+    margin: 3em auto;
+    border: 0.1em solid lightcoral;
+    border-radius: 0.5em;
+}
+
+.banner-bg-block {
+    position: absolute;
+    top: 1.5em;
+    left: 1.5em;
+    width: 10em;
+    height: 10em;
+    background-color: lightslategray;
+    z-index: 1;
+}
+
+.banner-overlay-card {
+    position: absolute;
+    bottom: 2em;
+    right: 1.5em;
+    width: 11em;
+    height: 7em;
+    background-color: white;
+    border: 0.05em solid lightgray;
+    padding: 0.8em;
+    box-sizing: border-box;
+    z-index: 10; 
+    box-shadow: 0 0.3em 0.6em rgba(0,0,0,0.1);
+}
+
+.banner-badge {
+    position: absolute;
+    top: -0.8em;
+    right: -0.8em;
+    background-color: lightcoral;
+    color: white;
+    padding: 0.3em 0.6em;
+    font-size: 0.8em;
+    border-radius: 0.3em;
+    z-index: 15;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5em;
+    background-color: slategray;
+    color: white;
+    font-size: 0.85em;
+}

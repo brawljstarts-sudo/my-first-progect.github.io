@@ -1,0 +1,46 @@
+body {
+    background-color: #aaaaaa;
+    margin: 0;
+    font-family: Verdana, sans-serif;
+}
+
+.content1 {
+    background-color: #CCCCCC;
+    padding: 0.1px;
+    margin-bottom: 20px;
+}
+
+.content2 {
+    background-color: #b1a555;
+    padding: 0.1px;
+}
+
+h1 {
+    color: white;
+    background: #8A6655;
+    margin: 0;
+    padding: 15px;
+    text-align: center;
+}
+
+p {
+    background: #8A6655;
+    color: white;
+    padding: 5px;
+}
+
+span {
+    background: #8ABB55;
+    color: black;
+    padding: 5px;
+}
+
+span.block {
+    display: block; 
+    margin-bottom: 5px;
+}
+
+p.string {
+    display: inline; 
+    margin-right: 10px;
+}

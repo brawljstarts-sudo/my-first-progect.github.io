@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Практична робота №8 — Завдання 3 (Position)</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            height: 1500px; 
+            background-color: #fafafa;
+        }
+        .demo-area {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            background-color: lightgoldenrodyellow;
+            border: 2px dashed orange;
+            margin-top: 20px;
+        }
+        .box {
+            width: 180px;
+            padding: 15px;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        .static-box {
+            position: static;
+            background-color: gray;
+        }
+        .relative-box {
+            position: relative;
+            top: 20px;
+            left: 40px;
+            background-color: darkorange;
+        }
+        .absolute-box {
+            position: absolute;
+            top: 50px;
+            right: 30px;
+            background-color: crimson;
+        }
+        .fixed-box {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: darkgreen;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <p><a href="index.html">&larr; На головну</a></p>
+    <h1>Завдання №3: Позиціонування елементів (Position)</h1>
+
+    <div class="demo-area">
+        <div class="box static-box">Position: static</div>
+        <div class="box relative-box">Position: relative (top: 20px, left: 40px)</div>
+        <div class="box absolute-box">Position: absolute (top: 50px, right: 30px)</div>
+    </div>
+
+    <div class="box fixed-box">Position: fixed (внизу праворуч)</div>
+
+</body>
+</html>

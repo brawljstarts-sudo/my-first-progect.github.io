@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Практична робота №8 — Завдання 4 (z-index)</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .container {
+            position: relative;
+            height: 300px;
+            margin-top: 20px;
+        }
+        .layer {
+            position: absolute;
+            width: 200px;
+            height: 150px;
+            padding: 10px;
+            color: white;
+            font-size: 1.1em;
+            font-weight: bold;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+        .layer-1 {
+            top: 20px;
+            left: 20px;
+            background-color: dodgerblue;
+            z-index: 1; /* Найнижчий шар[cite: 149, 150] */
+        }
+        .layer-2 {
+            top: 60px;
+            left: 70px;
+            background-color: mediumseagreen;
+            z-index: 10; /* Найвищий шар[cite: 149, 150] */
+        }
+        .layer-3 {
+            top: 100px;
+            left: 120px;
+            background-color: tomato;
+            z-index: 5; /* Середній шар[cite: 149, 150] */
+        }
+    </style>
+</head>
+<body>
+
+    <p><a href="index.html">&larr; На головну</a></p>
+    <h1>Завдання №4: Керування шарами за допомогою z-index</h1>
+
+    <div class="container">
+        <div class="layer layer-1">Блок №1 (z-index: 1)</div>
+        <div class="layer layer-2">Блок №2 (z-index: 10 - зверху)</div>
+        <div class="layer layer-3">Блок №3 (z-index: 5)</div>
+    </div>
+
+</body>
+</html>
